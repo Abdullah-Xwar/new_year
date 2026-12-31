@@ -1,0 +1,17 @@
+{
+  "name": "new-year-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer 3D New Year 2027 game",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

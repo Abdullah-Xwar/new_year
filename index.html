@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yeni Yıl 2027 | Multiplayer World</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div id="loading">
+        <h1>2027</h1>
+        <p>Yeni yıl dünyası hazırlanıyor...</p>
+    </div>
+
+    <div id="startScreen">
+        <div class="startCard">
+            <h1>2027</h1>
+            <h2>Yeni Yıl Dünyasına Hoş Geldin!</h2>
+
+            <p>
+                Arkadaşlarınla birlikte yeni yılı karşıla.
+            </p>
+
+            <input
+                id="playerName"
+                maxlength="18"
+                placeholder="Oyuncu adını yaz"
+            >
+
+            <button id="startButton">
+                Dünyaya Katıl
+            </button>
+
+            <p id="connectionStatus">
+                Sunucuya bağlanılıyor...
+            </p>
+        </div>
+    </div>
+
+    <div id="gameUI">
+
+        <div id="topBar">
+            <div class="logo">2027 WORLD</div>
+
+            <div id="countdown">
+                <span id="countdownLabel">YENİ YILA KALAN</span>
+                <strong id="timer">00:00:00</strong>
+            </div>
+
+            <button id="soundButton">Sesi Aç</button>
+        </div>
+
+        <div id="playerCount">
+            Oyuncular: <span id="playersNumber">0</span>
+        </div>
+
+        <div id="controls">
+            <strong>Kontroller</strong>
+            <p>W A S D — Hareket</p>
+            <p>Fare — Kamera</p>
+            <p>SPACE — Zıplama</p>
+            <p>E — Konfeti kapsülü</p>
+            <p>ESC — Fareyi serbest bırak</p>
+        </div>
+
+        <div id="crosshair">+</div>
+
+        <div id="chatBox">
+            <div id="chatMessages"></div>
+
+            <form id="chatForm">
+                <input
+                    id="chatInput"
+                    maxlength="180"
+                    placeholder="Mesaj yaz..."
+                    autocomplete="off"
+                >
+
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+
+        <div id="notification"></div>
+
+        <div id="celebrationText">
+            MUTLU YILLAR 2027!
+        </div>
+
+    </div>
+
+    <script type="module" src="game.js"></script>
+
+</body>
+</html>
